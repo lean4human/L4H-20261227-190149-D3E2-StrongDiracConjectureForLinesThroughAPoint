@@ -12,20 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "02de06031881933f32a863b8990af74029ef52ed4d494c4976891ea16b630e4b",
-      "source": {
-        "revision": "05c67858bdb6feaa12f6aca4bedea1ffda15034c",
-        "path": "README.md",
-        "sha256": "4f39c4927695161fbd2abea573e83d5c0b3057849532cbfac24f9fa9a6382e20",
-        "authors": [
-          "Peter Brass",
-          "William O. J. Moser",
-          "János Pach"
-        ],
-        "locator": "Dirac's Conjecture, Conjecture paragraph",
-        "prior_credit": "David Wood names Gabriel A. Dirac in the Garden. Zeye Han distinguishes Dirac’s 1951 rounded bound from the strong version allowing a fixed loss. Jan Florek credits the latter to Peter Brass, William O. J. Moser and János Pach (2005, p. 313). Michael S. Payne and David R. Wood state the additive version. Ben Lund gives a straight-line example requiring a loss of at least eight and a half. Ben D. Lund, George B. Purdy and Justin W. Smith obtain unbounded losses for pseudolines."
-      },
       "reading": {
         "en": {
           "statement": "Is there an absolute real constant $c$ such that every finite set $P$ of $n$ points in the real plane, not all collinear, contains a point incident to at least $n/2-c$ distinct lines determined by $P$?",
@@ -37,7 +23,45 @@
           "title": "平面点集的强狄拉克猜想",
           "value": "若成立，点集中必有一点所经过的直线数至少达到点数的一半减去一个固定常数。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Sets of size at most two are collinear. Any number of points may share a line as long as some point lies off it.",
+        "correspondence": {
+          "conclusion": "One constant works for every point set. The selected point may depend on the set.",
+          "correspondence": "Every determined line through the chosen point contains a second point of the set. Conversely, each such pair spans a determined line through the chosen point. Set cardinality removes repeated spans.",
+          "definitions": "For the selected point and each different point, take their affine span. These spans form a finite set because the second point ranges over a finite set. Its cardinality counts each distinct line once.",
+          "hypotheses": "A line is determined by the set when it contains two distinct points of the set. All points on the same straight line give only one line through the selected point.",
+          "reviewer": "site-review-2SZa2QVGZUvCo-daZqoDAIx57dtipydT5MkLoTgf4tM",
+          "scope": "The constant is chosen before the set. This concerns real straight lines. The counterexample for pseudolines uses a broader class of curves.",
+          "source_statement": "Is there an absolute real constant $c$ such that every finite set $P$ of $n$ points in the real plane, not all collinear, contains a point incident to at least $n/2-c$ distinct lines determined by $P$?"
+        },
+        "dependencies": "Finite sets, collinearity, affine spans of two distinct points and cardinalities of finite sets of lines.",
+        "domains": "Finite sets of points in the real affine plane, represented by pairs of real numbers.",
+        "evidence": {
+          "audit_sha256": "dc3107b26bf903e7b7f984ea0839e7d99ef54de8593929cc6dcc42c0d98b7b17",
+          "owner_pull_request": 1,
+          "proposal_sha256": "e2bbf71bf76c752c4eb8ac60f6cf1baceb28e788a36dca242b80a310581c0e70"
+        },
+        "nonvacuity": "Three vertices of a nondegenerate triangle give an admissible set.",
+        "preparer": "site-publication-05c67858bdb6feaa12f6aca4bedea1ffda15034c",
+        "reviewer": "site-review-2SZa2QVGZUvCo-daZqoDAIx57dtipydT5MkLoTgf4tM",
+        "source_sha256": "4f39c4927695161fbd2abea573e83d5c0b3057849532cbfac24f9fa9a6382e20",
+        "target_digest": "02de06031881933f32a863b8990af74029ef52ed4d494c4976891ea16b630e4b"
+      },
+      "source": {
+        "authors": [
+          "Peter Brass",
+          "William O. J. Moser",
+          "János Pach"
+        ],
+        "locator": "Dirac's Conjecture, Conjecture paragraph",
+        "path": "README.md",
+        "prior_credit": "David Wood names Gabriel A. Dirac in the Garden. Zeye Han distinguishes Dirac’s 1951 rounded bound from the strong version allowing a fixed loss. Jan Florek credits the latter to Peter Brass, William O. J. Moser and János Pach (2005, p. 313). Michael S. Payne and David R. Wood state the additive version. Ben Lund gives a straight-line example requiring a loss of at least eight and a half. Ben D. Lund, George B. Purdy and Justin W. Smith obtain unbounded losses for pseudolines.",
+        "revision": "05c67858bdb6feaa12f6aca4bedea1ffda15034c",
+        "sha256": "4f39c4927695161fbd2abea573e83d5c0b3057849532cbfac24f9fa9a6382e20"
+      },
+      "state": "ready",
+      "target_digest": "02de06031881933f32a863b8990af74029ef52ed4d494c4976891ea16b630e4b"
     }
   }
 }
