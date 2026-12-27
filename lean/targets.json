@@ -9,5 +9,35 @@
   "harness_revision": "2013bfc6f06d0a547d796402183209880f496026",
   "repository": "lean4human/L4H-20261227-190149-D3E2-StrongDiracConjectureForLinesThroughAPoint",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "02de06031881933f32a863b8990af74029ef52ed4d494c4976891ea16b630e4b",
+      "source": {
+        "revision": "05c67858bdb6feaa12f6aca4bedea1ffda15034c",
+        "path": "README.md",
+        "sha256": "4f39c4927695161fbd2abea573e83d5c0b3057849532cbfac24f9fa9a6382e20",
+        "authors": [
+          "Peter Brass",
+          "William O. J. Moser",
+          "János Pach"
+        ],
+        "locator": "Dirac's Conjecture, Conjecture paragraph",
+        "prior_credit": "David Wood names Gabriel A. Dirac in the Garden. Zeye Han distinguishes Dirac’s 1951 rounded bound from the strong version allowing a fixed loss. Jan Florek credits the latter to Peter Brass, William O. J. Moser and János Pach (2005, p. 313). Michael S. Payne and David R. Wood state the additive version. Ben Lund gives a straight-line example requiring a loss of at least eight and a half. Ben D. Lund, George B. Purdy and Justin W. Smith obtain unbounded losses for pseudolines."
+      },
+      "reading": {
+        "en": {
+          "statement": "Is there an absolute real constant $c$ such that every finite set $P$ of $n$ points in the real plane, not all collinear, contains a point incident to at least $n/2-c$ distinct lines determined by $P$?",
+          "title": "Strong Dirac conjecture for lines through a point",
+          "value": "A fixed additive loss would locate a point on nearly half as many lines as there are points."
+        },
+        "zh": {
+          "statement": "是否存在绝对实常数 $c$，使得实平面上任意不全共线的 $n$ 个点组成的集合 $P$ 中，必有一点至少在 $n/2-c$ 条由 $P$ 确定的不同直线上？",
+          "title": "平面点集的强狄拉克猜想",
+          "value": "若成立，点集中必有一点所经过的直线数至少达到点数的一半减去一个固定常数。"
+        }
+      }
+    }
+  }
 }
