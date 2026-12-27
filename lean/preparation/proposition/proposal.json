@@ -1,0 +1,113 @@
+{
+  "clauses": [
+    {
+      "excerpt": "set $ P $ of $ n $ points in the plane",
+      "id": "plane",
+      "lean_fragment": "∀ P : Finset (ℝ × ℝ)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "not all collinear",
+      "id": "noncollinear",
+      "lean_fragment": "¬ Collinear ℝ (P : Set (ℝ × ℝ))",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "there is a point in $ P $",
+      "id": "point",
+      "lean_fragment": "∃ p ∈ P",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "lines determined by $ P $",
+      "id": "lines",
+      "lean_fragment": "∃ q ∈ P, q ≠ p ∧ L = affineSpan ℝ ({p, q} : Set (ℝ × ℝ))",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "lines determined by $ P $",
+      "id": "distinct",
+      "lean_fragment": "}).ncard : ℝ)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "for some constant $ c $",
+      "id": "constant",
+      "lean_fragment": "∃ c : ℝ",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "at least $ \\frac{n}{2}-c $",
+      "id": "bound",
+      "lean_fragment": "(P.card : ℝ) / 2 - c ≤",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-05c67858bdb6feaa12f6aca4bedea1ffda15034c",
+  "reading": {
+    "en": {
+      "contribution": "A fixed additive loss would locate a point on nearly half as many lines as there are points.",
+      "credit": "David Wood names Gabriel A. Dirac in the Garden. Zeye Han distinguishes Dirac’s 1951 rounded bound from the strong version allowing a fixed loss. Jan Florek credits the latter to Peter Brass, William O. J. Moser and János Pach (2005, p. 313). Michael S. Payne and David R. Wood state the additive version. Ben Lund gives a straight-line example requiring a loss of at least eight and a half. Ben D. Lund, George B. Purdy and Justin W. Smith obtain unbounded losses for pseudolines.",
+      "motivation": "When several points lie on a single line, counting the other points can overestimate how many distinct lines pass through a chosen point. How large a count can always be guaranteed?",
+      "statement": "Is there an absolute real constant $c$ such that every finite set $P$ of $n$ points in the real plane, not all collinear, contains a point incident to at least $n/2-c$ distinct lines determined by $P$?",
+      "title": "Strong Dirac conjecture for lines through a point"
+    },
+    "zh": {
+      "contribution": "若成立，点集中必有一点所经过的直线数至少达到点数的一半减去一个固定常数。",
+      "credit": "David Wood 的原帖沿用 Gabriel A. Dirac 的名字。Zeye Han 区分了 Dirac 在 1951 年提出的取整下界与允许固定损失的强猜想。Jan Florek 将强猜想归于 Peter Brass、William O. J. Moser 和 János Pach（2005 年，第 313 页）。Michael S. Payne 和 David R. Wood 也写出了允许固定损失的版本。Ben Lund 的直线例子要求常数至少为八点五。Ben D. Lund、George B. Purdy 和 Justin W. Smith 的无界损失例子使用伪直线。",
+      "motivation": "多个点可能位于同一直线上。选取一个点后，至少能保证有多少条不同的连线经过它？",
+      "statement": "是否存在绝对实常数 $c$，使得实平面上任意不全共线的 $n$ 个点组成的集合 $P$ 中，必有一点至少在 $n/2-c$ 条由 $P$ 确定的不同直线上？",
+      "title": "平面点集的强狄拉克猜想"
+    }
+  },
+  "repository": "lean4human/L4H-20261227-190149-D3E2-StrongDiracConjectureForLinesThroughAPoint",
+  "review_scope": {
+    "boundary_cases": "Sets of size at most two are collinear. Any number of points may share a line as long as some point lies off it.",
+    "correspondence": {
+      "conclusion": "One constant works for every point set. The selected point may depend on the set.",
+      "correspondence": "Every determined line through the chosen point contains a second point of the set. Conversely, each such pair spans a determined line through the chosen point. Set cardinality removes repeated spans.",
+      "definitions": "For the selected point and each different point, take their affine span. These spans form a finite set because the second point ranges over a finite set. Its cardinality counts each distinct line once.",
+      "hypotheses": "A line is determined by the set when it contains two distinct points of the set. All points on the same straight line give only one line through the selected point.",
+      "reviewer": "site-review-2SZa2QVGZUvCo-daZqoDAIx57dtipydT5MkLoTgf4tM",
+      "scope": "The constant is chosen before the set. This concerns real straight lines. The counterexample for pseudolines uses a broader class of curves.",
+      "source_statement": "Is there an absolute real constant $c$ such that every finite set $P$ of $n$ points in the real plane, not all collinear, contains a point incident to at least $n/2-c$ distinct lines determined by $P$?"
+    },
+    "dependencies": "Finite sets, collinearity, affine spans of two distinct points and cardinalities of finite sets of lines.",
+    "domains": "Finite sets of points in the real affine plane, represented by pairs of real numbers.",
+    "nonvacuity": "Three vertices of a nondegenerate triangle give an admissible set.",
+    "preparer": "site-publication-05c67858bdb6feaa12f6aca4bedea1ffda15034c",
+    "reviewer": "site-review-2SZa2QVGZUvCo-daZqoDAIx57dtipydT5MkLoTgf4tM",
+    "source_sha256": "4f39c4927695161fbd2abea573e83d5c0b3057849532cbfac24f9fa9a6382e20",
+    "target_digest": "02de06031881933f32a863b8990af74029ef52ed4d494c4976891ea16b630e4b"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Peter Brass",
+      "William O. J. Moser",
+      "János Pach"
+    ],
+    "locator": "Dirac's Conjecture, Conjecture paragraph",
+    "path": "README.md",
+    "prior_credit": "David Wood names Gabriel A. Dirac in the Garden. Zeye Han distinguishes Dirac’s 1951 rounded bound from the strong version allowing a fixed loss. Jan Florek credits the latter to Peter Brass, William O. J. Moser and János Pach (2005, p. 313). Michael S. Payne and David R. Wood state the additive version. Ben Lund gives a straight-line example requiring a loss of at least eight and a half. Ben D. Lund, George B. Purdy and Justin W. Smith obtain unbounded losses for pseudolines.",
+    "revision": "05c67858bdb6feaa12f6aca4bedea1ffda15034c",
+    "sha256": "4f39c4927695161fbd2abea573e83d5c0b3057849532cbfac24f9fa9a6382e20"
+  },
+  "source_digest": "4f39c4927695161fbd2abea573e83d5c0b3057849532cbfac24f9fa9a6382e20",
+  "sources": {
+    "README.md": {
+      "sha256": "4f39c4927695161fbd2abea573e83d5c0b3057849532cbfac24f9fa9a6382e20"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.LinearAlgebra.AffineSpace.FiniteDimensional\nimport Mathlib.Data.Set.Card\nimport Mathlib.Basic.Real.Basic\n\ndef wishpool_target_prop : Prop :=\n  ∃ c : ℝ, ∀ P : Finset (ℝ × ℝ), ¬ Collinear ℝ (P : Set (ℝ × ℝ)) →\n    ∃ p ∈ P, (P.card : ℝ) / 2 - c ≤\n      (({L : AffineSubspace ℝ (ℝ × ℝ) |\n        ∃ q ∈ P, q ≠ p ∧ L = affineSpan ℝ ({p, q} : Set (ℝ × ℝ))}).ncard : ℝ)\n",
+    "state": "preparing",
+    "target_digest": "02de06031881933f32a863b8990af74029ef52ed4d494c4976891ea16b630e4b"
+  },
+  "target_id": "proposition"
+}
